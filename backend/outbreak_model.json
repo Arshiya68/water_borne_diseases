@@ -1,0 +1,22 @@
+{
+  "type": "rule_based_classifier",
+  "features": [
+    "turbidity",
+    "chlorophyll",
+    "nitrates",
+    "sulphates",
+    "ph",
+    "dissolved_oxygen",
+    "tss",
+    "diarrhea",
+    "vomiting",
+    "fever",
+    "abdominal_pain",
+    "dehydration",
+    "people_affected"
+  ],
+  "low_threshold": 73.71017780659955,
+  "high_threshold": 90.02793607415273,
+  "trained_at": "2026-04-22T19:25:16.847986",
+  "sample_count": 600
+}
